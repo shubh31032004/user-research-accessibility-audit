@@ -12,7 +12,7 @@ Evaluate the usability and accessibility of Google Classroom from a student pers
 - Recommendations
 
 ## Files
-- User-Research-And-Accessibility-Audit.pptx
+- User-Research-and-Accessibility-Audit.pptx
 
 ## Focus Areas
 - Navigation
